@@ -1,0 +1,89 @@
+body{
+    text-align: center;
+    background-color: rgb(0, 0, 0);
+    font-family:'Courier New', Courier, monospace
+}
+
+
+section {
+    text-align: center;
+    max-width: 500px;
+    margin: auto;
+    color: white;  /* ← 追加：セクション内の文字色を白に変更 */
+}
+
+
+#animal-rabbit{
+    margin-top: 50px;
+    margin-bottom: 70px;
+}
+
+#animal-redpanda{
+    margin-bottom: 70px;
+}
+
+#animal-raccoon{
+    margin-bottom: 70px;
+}
+
+h1{
+    font-size: 40px;
+    margin: 50px;
+    color: rgb(255, 0, 0);
+}
+
+h2{
+    font-size: 30px;
+    color: rgb(255, 0, 0);
+}
+
+h3{
+    font-style: oblique;
+}
+
+p{
+    text-align: justify;
+    line-height: 25px;
+}
+
+img{
+    width: 500px;
+}
+
+.animal-link{
+    margin: 10px;
+    text-decoration: double;
+    font-weight: normal;
+    font-size: medium;
+    color: rgb(0, 0, 0);
+    border-radius: 20px;
+    background-color: rgb(255, 0, 0);
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.animal-link:hover{
+    background-color: aliceblue;
+}
+
+/* ここまで既存のCSS */
+
+/* ナビゲーションリンクの色設定 */
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: darkred;
+    text-decoration: underline;
+}
+
+
